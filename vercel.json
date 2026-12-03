@@ -26,6 +26,6 @@
     }
   ],
   "redirects": [
-    { "source": "/:path*", "has": [{ "type": "host", "value": "www.samuelcglantz.com" }], "destination": "https://samuelcglantz.com/:path*", "permanent": true }
+    { "source": "/:path(.*)", "has": [{ "type": "host", "value": "www.samuelcglantz.com" }], "destination": "https://samuelcglantz.com/:path", "permanent": true }
   ]
 }
