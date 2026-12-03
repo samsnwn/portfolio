@@ -4,13 +4,6 @@ test.beforeEach(async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'no-preference' });
 });
 
-test('sound starts muted', async ({ page }) => {
-  await page.goto('/');
-  const sound = page.getByRole('button', { name: /sound/i });
-  await expect(sound).toHaveAttribute('aria-pressed', 'false');
-  await expect(sound).toHaveAccessibleName(/sound off/i);
-});
-
 test('effects toggle persists across reload', async ({ page }) => {
   await page.goto('/');
   await page.getByRole('button', { name: /effects/i }).click();

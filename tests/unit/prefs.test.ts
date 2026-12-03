@@ -23,9 +23,9 @@ const throwing: Storage = {
 };
 
 describe('prefs', () => {
-  it('defaults to sound off and effects on', () => {
-    expect(DEFAULT_PREFS).toEqual({ sound: false, fx: true });
-    expect(readPrefs(null)).toEqual({ sound: false, fx: true });
+  it('defaults to effects on', () => {
+    expect(DEFAULT_PREFS).toEqual({ fx: true });
+    expect(readPrefs(null)).toEqual({ fx: true });
   });
 
   it('returns defaults when storage throws on read', () => {
@@ -38,11 +38,11 @@ describe('prefs', () => {
 
   it('round-trips written prefs', () => {
     const s = memoryStorage();
-    writePrefs({ sound: true, fx: false }, s);
-    expect(readPrefs(s)).toEqual({ sound: true, fx: false });
+    writePrefs({ fx: false }, s);
+    expect(readPrefs(s)).toEqual({ fx: false });
   });
 
   it('does not throw when storage throws on write', () => {
-    expect(() => writePrefs({ sound: true, fx: false }, throwing)).not.toThrow();
+    expect(() => writePrefs({ fx: false }, throwing)).not.toThrow();
   });
 });

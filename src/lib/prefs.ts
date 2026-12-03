@@ -1,6 +1,6 @@
-export type Prefs = { sound: boolean; fx: boolean };
+export type Prefs = { fx: boolean };
 
-export const DEFAULT_PREFS: Prefs = { sound: false, fx: true };
+export const DEFAULT_PREFS: Prefs = { fx: true };
 
 const KEY = 'portfolio.prefs';
 
@@ -24,7 +24,6 @@ export function readPrefs(storage?: Storage | null): Prefs {
     if (typeof parsed !== 'object' || parsed === null) return { ...DEFAULT_PREFS };
     const p = parsed as Partial<Record<keyof Prefs, unknown>>;
     return {
-      sound: typeof p.sound === 'boolean' ? p.sound : DEFAULT_PREFS.sound,
       fx: typeof p.fx === 'boolean' ? p.fx : DEFAULT_PREFS.fx,
     };
   } catch {

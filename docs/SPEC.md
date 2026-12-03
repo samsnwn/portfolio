@@ -14,7 +14,6 @@ The interactive pieces are there to get attention. The real goal is that a recru
 
 - **Theme:** 80s arcade mixed with cyberpunk neon. Magenta and cyan glow on dark backgrounds, an arcade HUD, light glitch effects.
 - **Navigation:** a themed "level select" site. The site itself is *not* a game world, apart from launch-ship mode (§6).
-- **Sound:** muted by default, with a speaker toggle in the HUD. Nothing ever plays automatically.
 - **Motion and accessibility:**
   - Glitch, scanline and flicker effects are off when `prefers-reduced-motion` is set.
   - The HUD has a manual toggle for these effects.

@@ -40,14 +40,6 @@ export default function Hud() {
         <div className="ml-auto flex items-center gap-2">
           <button
             type="button"
-            aria-pressed={prefs.sound}
-            onClick={() => update({ ...prefs, sound: !prefs.sound })}
-            className="rounded border border-muted/40 px-2.5 py-1 text-sm text-muted hover:border-cyan hover:text-cyan aria-pressed:border-cyan aria-pressed:text-cyan"
-          >
-            {prefs.sound ? 'Sound on' : 'Sound off'}
-          </button>
-          <button
-            type="button"
             aria-pressed={prefs.fx}
             onClick={() => update({ ...prefs, fx: !prefs.fx })}
             className="rounded border border-muted/40 px-2.5 py-1 text-sm text-muted hover:border-magenta hover:text-magenta aria-pressed:border-magenta aria-pressed:text-magenta"
